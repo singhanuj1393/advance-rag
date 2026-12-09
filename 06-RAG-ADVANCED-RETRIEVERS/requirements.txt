@@ -1,0 +1,18 @@
+# LangChain core packages
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-text-splitters
+langchain-chroma
+langgraph
+pypdf
+chromadb
+# Self-Query retriever requires lark for structured query parsing
+lark
+# Token counting for OpenAI models
+tiktoken
+python-dotenv
+
+# Notebook support for VS Code
+ipykernel
